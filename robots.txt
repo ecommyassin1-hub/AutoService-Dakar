@@ -1,4 +1,4 @@
 User-agent: *
 Allow: /
 
-Sitemap: https://autoservice-dakar.vercel.app/sitemap.xml
+Sitemap: https://www.autoservicedakar.es/sitemap.xml
